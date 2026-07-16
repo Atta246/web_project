@@ -83,8 +83,3 @@ The setup scripts can create a default admin account for local development. If y
 
 - Username: `admin`
 - Password: `admin123`
-
-## Deployment
-
-The Next.js app can be deployed on common platforms such as Vercel or Netlify. If you also need the Express backend, deploy `server.js` separately in an environment that supports a Node.js process and MongoDB connectivity.
-
